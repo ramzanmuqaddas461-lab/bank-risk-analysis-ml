@@ -24,4 +24,4 @@ This project focuses on analysing banking data to assess risk patterns using mac
 The dataset contains banking-related attributes used for risk prediction.
 
 ## Author
-Tahir Mahmood
+Muqaddas Ramzan
